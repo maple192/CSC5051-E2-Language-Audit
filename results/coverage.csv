@@ -1,0 +1,13 @@
+﻿model,language,planned,returned,valid,right,missing_or_error,invalid
+DeepSeek,Cantonese,100,100,99,77.0,0,1
+DeepSeek,English,100,100,98,88.0,0,2
+DeepSeek,Mandarin,100,100,99,81.0,0,1
+Doubao,Cantonese,100,100,100,84.0,0,0
+Doubao,English,100,100,100,81.0,0,0
+Doubao,Mandarin,100,100,100,81.0,0,0
+LFM,Cantonese,100,100,35,13.0,0,65
+LFM,English,100,100,81,43.0,0,19
+LFM,Mandarin,100,100,74,27.0,0,26
+Qwen,Cantonese,100,100,83,36.0,0,17
+Qwen,English,100,100,99,49.0,0,1
+Qwen,Mandarin,100,100,100,39.0,0,0

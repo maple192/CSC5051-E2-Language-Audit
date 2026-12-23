@@ -1,0 +1,13 @@
+﻿model,language,n,input_mean,output_mean,input_sum,output_sum
+DeepSeek,Cantonese,100,79.51,1.13,7951,113
+DeepSeek,English,100,72.23,3.55,7223,355
+DeepSeek,Mandarin,100,64.58,1.14,6458,114
+Doubao,Cantonese,100,135.08,1.3,13508,130
+Doubao,English,100,118.44,1.32,11844,132
+Doubao,Mandarin,100,112.01,1.33,11201,133
+LFM,Cantonese,100,109.31,13.91,10931,1391
+LFM,English,100,80.0,5.39,8000,539
+LFM,Mandarin,100,86.62,2.58,8662,258
+Qwen,Cantonese,100,90.98,7.1,9098,710
+Qwen,English,100,85.2,4.43,8520,443
+Qwen,Mandarin,100,76.37,4.41,7637,441

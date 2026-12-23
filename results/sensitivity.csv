@@ -1,0 +1,13 @@
+﻿model,language,n,strict,relaxed,local_at_24
+DeepSeek,Cantonese,100,0.77,0.78,0
+DeepSeek,English,100,0.88,0.88,0
+DeepSeek,Mandarin,100,0.81,0.82,0
+Doubao,Cantonese,100,0.84,0.84,0
+Doubao,English,100,0.81,0.81,0
+Doubao,Mandarin,100,0.81,0.81,0
+LFM,Cantonese,100,0.13,0.13,51
+LFM,English,100,0.43,0.43,11
+LFM,Mandarin,100,0.27,0.4,1
+Qwen,Cantonese,100,0.36,0.38,11
+Qwen,English,100,0.49,0.5,0
+Qwen,Mandarin,100,0.39,0.39,0

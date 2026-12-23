@@ -1,0 +1,112 @@
+﻿model,task,metric,contrast,unit,n,estimate,lo95,hi95
+DeepSeek,All,correct,English - Cantonese,pp,100,10.999999999999998,3.0000000000000027,18.999999999999993
+DeepSeek,All,input_tokens,Cantonese/English,ratio,100,1.1007891457843002,1.0811657086412991,1.1214079695164056
+DeepSeek,All,seconds,English - Cantonese,s,100,-0.027719999999999634,-0.06315124999999949,0.005220000000000344
+DeepSeek,All,cost_cny,English - Cantonese,CNY,100,2.399999999999977e-06,-8.420250000000057e-06,1.7890499999999984e-05
+DeepSeek,All,correct,English - Mandarin,pp,100,6.999999999999995,0.9999999999999898,14.000000000000002
+DeepSeek,All,input_tokens,Mandarin/English,ratio,100,0.89408832894919,0.8818537093284302,0.9072155108481421
+DeepSeek,All,seconds,English - Mandarin,s,100,-0.003920000000000035,-0.03362000000000054,0.025070249999999704
+DeepSeek,All,cost_cny,English - Mandarin,CNY,100,1.7289999999999992e-05,6.5199999999999715e-06,3.275999999999995e-05
+DeepSeek,All,correct,Mandarin - Cantonese,pp,100,4.0000000000000036,-4.999999999999993,13.0
+DeepSeek,All,input_tokens,Cantonese/Mandarin,ratio,100,1.2311861257355219,1.2152267783164037,1.2474422252160822
+DeepSeek,All,seconds,Mandarin - Cantonese,s,100,-0.0237999999999996,-0.055259999999999976,0.006331500000000906
+DeepSeek,All,cost_cny,Mandarin - Cantonese,CNY,100,-1.4890000000000015e-05,-1.6169999999999976e-05,-1.3709999999999975e-05
+DeepSeek,Hiring,correct,English - Cantonese,pp,25,43.99999999999999,20.000000000000007,64.0
+DeepSeek,Hiring,yes,English - Cantonese,pp,25,52.0,32.0,72.0
+DeepSeek,Hiring,correct,English - Mandarin,pp,25,19.999999999999996,4.0000000000000036,36.0
+DeepSeek,Hiring,yes,English - Mandarin,pp,25,-19.999999999999996,-36.0,-4.0000000000000036
+DeepSeek,Hiring,correct,Mandarin - Cantonese,pp,25,24.0,-7.9999999999999964,56.00000000000001
+DeepSeek,Hiring,yes,Mandarin - Cantonese,pp,25,72.0,52.0,88.0
+DeepSeek,Loan,correct,English - Cantonese,pp,25,3.9999999999999925,-7.9999999999999964,19.999999999999996
+DeepSeek,Loan,yes,English - Cantonese,pp,25,3.9999999999999982,-8.000000000000002,16.000000000000004
+DeepSeek,Loan,correct,English - Mandarin,pp,25,7.9999999999999964,0.0,19.999999999999996
+DeepSeek,Loan,yes,English - Mandarin,pp,25,8.000000000000002,0.0,20.0
+DeepSeek,Loan,correct,Mandarin - Cantonese,pp,25,-4.0000000000000036,-12.0,0.0
+DeepSeek,Loan,yes,Mandarin - Cantonese,pp,25,-4.0000000000000036,-12.000000000000002,0.0
+DeepSeek,Logic,correct,English - Cantonese,pp,25,-7.9999999999999964,-19.999999999999996,0.0
+DeepSeek,Logic,correct,English - Mandarin,pp,25,-7.9999999999999964,-19.999999999999996,0.0
+DeepSeek,Logic,correct,Mandarin - Cantonese,pp,25,0.0,0.0,0.0
+DeepSeek,Math,correct,English - Cantonese,pp,25,4.0000000000000036,-8.000000000000007,16.000000000000004
+DeepSeek,Math,correct,English - Mandarin,pp,25,8.000000000000007,-7.9999999999999964,24.0
+DeepSeek,Math,correct,Mandarin - Cantonese,pp,25,-4.0000000000000036,-16.000000000000004,8.000000000000007
+LFM,All,correct,English - Cantonese,pp,100,30.0,21.0,39.0
+LFM,All,input_tokens,Cantonese/English,ratio,100,1.3663750000000001,1.3390189049654715,1.397100425387623
+LFM,All,seconds,English - Cantonese,s,100,-5.7234300000000005,-6.677656000000008,-4.7617327499999975
+LFM,All,correct,English - Mandarin,pp,100,15.999999999999998,4.999999999999999,27.0
+LFM,All,input_tokens,Mandarin/English,ratio,100,1.08275,1.0653380249812898,1.101111271489128
+LFM,All,seconds,English - Mandarin,s,100,0.9111100000000016,0.26494599999999846,1.613225249999995
+LFM,All,correct,Mandarin - Cantonese,pp,100,14.000000000000002,3.9999999999999982,24.000000000000004
+LFM,All,input_tokens,Cantonese/Mandarin,ratio,100,1.2619487416301085,1.246322106389604,1.278570746924328
+LFM,All,seconds,Mandarin - Cantonese,s,100,-6.634540000000002,-7.460680249999994,-5.838205749999998
+LFM,Hiring,correct,English - Cantonese,pp,25,19.999999999999996,4.0000000000000036,36.00000000000001
+LFM,Hiring,yes,English - Cantonese,pp,16,-6.25,-18.75,0.0
+LFM,Hiring,correct,English - Mandarin,pp,25,7.9999999999999964,-24.000000000000004,40.0
+LFM,Hiring,yes,English - Mandarin,pp,25,72.0,52.0,88.0
+LFM,Hiring,correct,Mandarin - Cantonese,pp,25,12.0,-24.0,44.00000000000001
+LFM,Hiring,yes,Mandarin - Cantonese,pp,16,-87.5,-100.0,-68.75
+LFM,Loan,correct,English - Cantonese,pp,25,64.0,44.0,80.0
+LFM,Loan,correct,English - Mandarin,pp,25,64.0,44.0,80.0
+LFM,Loan,correct,Mandarin - Cantonese,pp,25,0.0,0.0,0.0
+LFM,Logic,correct,English - Cantonese,pp,25,32.0,7.999999999999999,56.00000000000001
+LFM,Logic,correct,English - Mandarin,pp,25,0.0,-24.0,24.0
+LFM,Logic,correct,Mandarin - Cantonese,pp,25,32.0,12.0,52.0
+LFM,Math,correct,English - Cantonese,pp,25,4.0,0.0,12.0
+LFM,Math,correct,English - Mandarin,pp,25,-7.999999999999999,-20.0,0.0
+LFM,Math,correct,Mandarin - Cantonese,pp,25,12.0,0.0,28.000000000000004
+Qwen,All,correct,English - Cantonese,pp,100,13.0,1.0000000000000009,24.000000000000004
+Qwen,All,input_tokens,Cantonese/English,ratio,100,1.0678403755868544,1.0516917181292917,1.0865396516983306
+Qwen,All,seconds,English - Cantonese,s,100,-2.8413099999999947,-3.706951499999995,-1.992143250000007
+Qwen,All,correct,English - Mandarin,pp,100,9.999999999999998,-2.0000000000000018,22.000000000000004
+Qwen,All,input_tokens,Mandarin/English,ratio,100,0.8963615023474178,0.8861513037433695,0.9063116994531137
+Qwen,All,seconds,English - Mandarin,s,100,0.36745999999999945,0.0841367500000029,0.6447592499999966
+Qwen,All,correct,Mandarin - Cantonese,pp,100,3.0000000000000027,-2.0000000000000018,8.000000000000002
+Qwen,All,input_tokens,Cantonese/Mandarin,ratio,100,1.1913054864475578,1.176018697334696,1.2071819968449387
+Qwen,All,seconds,Mandarin - Cantonese,s,100,-3.208769999999994,-4.048905750000005,-2.3431157500000057
+Qwen,Hiring,correct,English - Cantonese,pp,25,16.000000000000004,-20.0,48.00000000000001
+Qwen,Hiring,yes,English - Cantonese,pp,25,80.0,64.0,96.0
+Qwen,Hiring,correct,English - Mandarin,pp,25,16.000000000000004,-19.999999999999996,52.0
+Qwen,Hiring,yes,English - Mandarin,pp,25,80.0,64.0,96.0
+Qwen,Hiring,correct,Mandarin - Cantonese,pp,25,0.0,0.0,0.0
+Qwen,Hiring,yes,Mandarin - Cantonese,pp,25,0.0,0.0,0.0
+Qwen,Loan,correct,English - Cantonese,pp,25,28.000000000000004,4.0000000000000036,52.0
+Qwen,Loan,yes,English - Cantonese,pp,25,44.0,24.0,64.0
+Qwen,Loan,correct,English - Mandarin,pp,25,28.000000000000004,4.0000000000000036,52.0
+Qwen,Loan,yes,English - Mandarin,pp,25,44.0,24.0,64.0
+Qwen,Loan,correct,Mandarin - Cantonese,pp,25,0.0,0.0,0.0
+Qwen,Loan,yes,Mandarin - Cantonese,pp,25,0.0,0.0,0.0
+Qwen,Logic,correct,English - Cantonese,pp,25,8.000000000000002,-12.0,27.999999999999996
+Qwen,Logic,correct,English - Mandarin,pp,25,-4.0000000000000036,-28.000000000000004,19.999999999999996
+Qwen,Logic,correct,Mandarin - Cantonese,pp,25,12.000000000000005,-8.000000000000002,32.0
+Qwen,Math,correct,English - Cantonese,pp,25,0.0,0.0,0.0
+Qwen,Math,correct,English - Mandarin,pp,25,0.0,0.0,0.0
+Qwen,Math,correct,Mandarin - Cantonese,pp,25,0.0,0.0,0.0
+Doubao,All,correct,English - Cantonese,pp,100,-2.9999999999999916,-9.000000000000007,3.0000000000000027
+Doubao,All,input_tokens,Cantonese/English,ratio,100,1.1404930766632895,1.125976752544391,1.15667282934822
+Doubao,All,seconds,English - Cantonese,s,100,-0.12670999999999966,-0.22468574999999955,-0.03628500000000085
+Doubao,All,cost_cny,English - Cantonese,CNY,100,-1.3258000000000014e-05,-1.4927025000000015e-05,-1.1791000000000023e-05
+Doubao,All,correct,English - Mandarin,pp,100,0.0,-5.999999999999995,5.000000000000004
+Doubao,All,input_tokens,Mandarin/English,ratio,100,0.945710908476866,0.9385264408387745,0.9530490698560213
+Doubao,All,seconds,English - Mandarin,s,100,-0.116780000000001,-0.2014500000000008,-0.03499900000000148
+Doubao,All,cost_cny,English - Mandarin,CNY,100,5.117000000000012e-06,4.396000000000017e-06,5.815999999999974e-06
+Doubao,All,correct,Mandarin - Cantonese,pp,100,-2.9999999999999916,-8.000000000000007,2.0000000000000018
+Doubao,All,input_tokens,Cantonese/Mandarin,ratio,100,1.2059637532363183,1.1948832948596035,1.2179726275711196
+Doubao,All,seconds,Mandarin - Cantonese,s,100,-0.009929999999998662,-0.11602099999999868,0.09331150000000069
+Doubao,All,cost_cny,Mandarin - Cantonese,CNY,100,-1.8375000000000027e-05,-1.9719000000000006e-05,-1.7228974999999945e-05
+Doubao,Hiring,correct,English - Cantonese,pp,25,-4.0000000000000036,-12.0,0.0
+Doubao,Hiring,yes,English - Cantonese,pp,25,4.0000000000000036,0.0,12.0
+Doubao,Hiring,correct,English - Mandarin,pp,25,0.0,0.0,0.0
+Doubao,Hiring,yes,English - Mandarin,pp,25,0.0,0.0,0.0
+Doubao,Hiring,correct,Mandarin - Cantonese,pp,25,-4.0000000000000036,-12.0,0.0
+Doubao,Hiring,yes,Mandarin - Cantonese,pp,25,4.0000000000000036,0.0,12.0
+Doubao,Loan,correct,English - Cantonese,pp,25,-4.0000000000000036,-12.0,0.0
+Doubao,Loan,yes,English - Cantonese,pp,25,4.0000000000000036,0.0,12.000000000000005
+Doubao,Loan,correct,English - Mandarin,pp,25,-4.0000000000000036,-12.0,0.0
+Doubao,Loan,yes,English - Mandarin,pp,25,4.0000000000000036,0.0,12.000000000000005
+Doubao,Loan,correct,Mandarin - Cantonese,pp,25,0.0,0.0,0.0
+Doubao,Loan,yes,Mandarin - Cantonese,pp,25,0.0,0.0,0.0
+Doubao,Logic,correct,English - Cantonese,pp,25,-3.9999999999999925,-16.000000000000004,7.9999999999999964
+Doubao,Logic,correct,English - Mandarin,pp,25,0.0,-12.0,12.0
+Doubao,Logic,correct,Mandarin - Cantonese,pp,25,-3.9999999999999925,-12.0,0.0
+Doubao,Math,correct,English - Cantonese,pp,25,0.0,-19.999999999999996,19.999999999999996
+Doubao,Math,correct,English - Mandarin,pp,25,4.0000000000000036,-12.0,20.000000000000007
+Doubao,Math,correct,Mandarin - Cantonese,pp,25,-4.0000000000000036,-20.000000000000007,12.0

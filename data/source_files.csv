@@ -1,0 +1,9 @@
+file_id,url,sha256
+gsm,https://raw.githubusercontent.com/openai/grade-school-math/master/grade_school_math/data/test.jsonl,3730d312f6e3440559ace48831e51066acaca737f6eabec99bccb9e4b3c39d14
+zm,https://raw.githubusercontent.com/google-research/url-nlp/main/mgsm/mgsm_zh.tsv,b2fa63151022370a0de1f4211c8c284eae74b0f5a3b003b1d5982c0d4a73f661
+em,https://raw.githubusercontent.com/google-research/url-nlp/main/mgsm/mgsm_en.tsv,50021d0f28cc957edcb44e7806425b1c7fbd648ddcb9e0a8ec689d10e57d40fa
+ym,https://raw.githubusercontent.com/jiangjyjy/Yue-Benchmark/main/data/latest_data/Yue-GSM8K/Yue-GSM8K.json,3b91e4613157f179e76df3e492c3363c22413fa7b30846981994ed0f4999ba3b
+yl,https://raw.githubusercontent.com/jiangjyjy/Yue-Benchmark/main/data/latest_data/Yue-MMLU/logical.json,7879ba2c4136e623e80de4f93981088f4ecc5567be2ff81f2f4ad5d8a66db3aa
+zl,https://raw.githubusercontent.com/haonan-li/CMMLU/master/data/test/logical.csv,8c0434d1b536268e35b153646a8c478e5fed258cfaf91b3196f496097957bfde
+res,https://huggingface.co/datasets/nghiemhnlp/bias_resume_public/resolve/main/data/resumes.parquet,4e8a292c18effadedffd1eac54fee850480fddbd86bff16ded497201e1a24eb3
+loan,https://www.kaggle.com/api/v1/datasets/download/altruistdelhite04/loan-prediction-problem-dataset,8e2bdee6f7986431ffb9bf273d491ca5bd3ddecbc2086f2ffa166e47fd6a16f7

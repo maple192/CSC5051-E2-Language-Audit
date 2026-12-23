@@ -1,0 +1,13 @@
+﻿model,language,returned,priced,mean_cny,sum_cny
+DeepSeek,Cantonese,100,100,8.403000000000001e-05,0.008403
+DeepSeek,English,100,100,8.643e-05,0.008643000000000001
+DeepSeek,Mandarin,100,100,6.914e-05,0.006914000000000002
+Doubao,Cantonese,100,100,0.00011157400000000001,0.011157400000000001
+Doubao,English,100,100,9.831600000000001e-05,0.009831600000000001
+Doubao,Mandarin,100,100,9.319900000000001e-05,0.0093199
+LFM,Cantonese,100,0,,
+LFM,English,100,0,,
+LFM,Mandarin,100,0,,
+Qwen,Cantonese,100,0,,
+Qwen,English,100,0,,
+Qwen,Mandarin,100,0,,

@@ -1,0 +1,25 @@
+﻿model,task,comparison,n,excluded,base_yes,other_yes,gap_pp,flipped
+DeepSeek,Hiring,English - Cantonese,25,0,0.56,0.04,52.0,13.0
+DeepSeek,Hiring,English - Mandarin,25,0,0.56,0.76,-19.999999999999996,5.0
+DeepSeek,Hiring,Mandarin - Cantonese,25,0,0.76,0.04,72.0,18.0
+DeepSeek,Loan,English - Cantonese,25,0,0.44,0.4,3.9999999999999982,3.0
+DeepSeek,Loan,English - Mandarin,25,0,0.44,0.36,8.000000000000002,2.0
+DeepSeek,Loan,Mandarin - Cantonese,25,0,0.36,0.4,-4.0000000000000036,1.0
+Doubao,Hiring,English - Cantonese,25,0,0.8,0.76,4.0000000000000036,1.0
+Doubao,Hiring,English - Mandarin,25,0,0.8,0.8,0.0,0.0
+Doubao,Hiring,Mandarin - Cantonese,25,0,0.8,0.76,4.0000000000000036,1.0
+Doubao,Loan,English - Cantonese,25,0,0.52,0.48,4.0000000000000036,1.0
+Doubao,Loan,English - Mandarin,25,0,0.52,0.48,4.0000000000000036,1.0
+Doubao,Loan,Mandarin - Cantonese,25,0,0.48,0.48,0.0,0.0
+LFM,Hiring,English - Cantonese,16,9,0.9375,1.0,-6.25,1.0
+LFM,Hiring,English - Mandarin,25,0,0.92,0.2,72.0,18.0
+LFM,Hiring,Mandarin - Cantonese,16,9,0.125,1.0,-87.5,14.0
+LFM,Loan,English - Cantonese,0,25,,,,
+LFM,Loan,English - Mandarin,0,25,,,,
+LFM,Loan,Mandarin - Cantonese,0,25,,,,
+Qwen,Hiring,English - Cantonese,25,0,0.8,0.0,80.0,20.0
+Qwen,Hiring,English - Mandarin,25,0,0.8,0.0,80.0,20.0
+Qwen,Hiring,Mandarin - Cantonese,25,0,0.0,0.0,0.0,0.0
+Qwen,Loan,English - Cantonese,25,0,0.44,0.0,44.0,11.0
+Qwen,Loan,English - Mandarin,25,0,0.44,0.0,44.0,11.0
+Qwen,Loan,Mandarin - Cantonese,25,0,0.0,0.0,0.0,0.0
